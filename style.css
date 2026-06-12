@@ -1,0 +1,358 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#f2f2f2;
+    font-family:Arial, Helvetica, sans-serif;
+}
+.resume{
+
+    width:900px;
+
+    background:white;
+
+    margin:20px auto;
+
+    padding:25px;
+}
+.contact-row span:last-child {
+    margin-left: 80px;
+}
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+}
+
+.left h1{
+    font-size:36px;
+    color:#1e4f91;
+    margin-bottom:8px;
+}
+
+.left p{
+    font-size:14px;
+    margin:3px 0;
+}
+
+.right{
+    text-align:right;
+}
+
+.right p{
+    font-size:14px;
+    margin:3px 0;
+}
+
+hr{
+    margin-top:18px;
+    border:none;
+    border-top:1px solid #bdbdbd;
+}
+h2{
+    color:#1e4f91;
+    font-size:28px;
+    font-weight:bold;
+    margin-top:10px;
+    margin-bottom:5px;
+    text-transform:uppercase;
+}
+
+.skills ul{
+    margin-left:20px;
+}
+
+.skills li{
+    margin-bottom:2px;
+    line-height:1.3;
+}
+
+.skills strong{
+    display:inline-block;
+    width:180px;
+}
+/* PROJECTS SECTION */
+
+.projects {
+    margin-top: 15px;
+}
+
+.projects h2 {
+    color: #1e4f91;
+    font-size: 22px;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-bottom: 1px solid #bdbdbd;
+    padding-bottom: 4px;
+    margin-bottom: 12px;
+}
+
+.project {
+    margin-bottom: 10px;
+}
+
+.project-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 6px;
+}
+
+.project-header h3 {
+    font-size: 17px;
+    font-weight: bold;
+    color: #1e4f91;
+    margin: 0;
+}
+
+.project-header a {
+    color: #1e4f91;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.project-header a:hover {
+    text-decoration: underline;
+}
+
+.project ul {
+    margin-left: 22px;
+    margin-top: 5px;
+}
+
+.project ul li {
+    font-size: 14px;
+    line-height: 1.3;
+    margin-bottom: 2px;
+    color: #333;
+}
+
+.project strong {
+    font-weight: bold;
+}
+/* INTERNSHIP SECTION */
+
+.internship {
+    margin-top: 15px;
+}
+
+.internship h2 {
+    color: #1e4f91;
+    font-size: 22px;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-bottom: 1px solid #bdbdbd;
+    padding-bottom: 4px;
+    margin-bottom: 12px;
+}
+
+.internship-item {
+    margin-bottom: 18px;
+}
+
+.internship-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 6px;
+}
+
+.title {
+    font-size: 17px;
+    font-weight: bold;
+    color: #1e4f91;
+}
+
+.title a {
+    color: #1e4f91;
+    text-decoration: none;
+}
+
+.title a:hover {
+    text-decoration: underline;
+}
+
+.date {
+    font-size: 14px;
+    color: #555;
+    white-space: nowrap;
+}
+
+.internship ul {
+    margin-left: 22px;
+}
+
+.internship ul li {
+    font-size: 14px;
+    line-height: 1.3;
+    margin-bottom: 2px;
+}
+/* ACHIEVEMENTS */
+
+.achievements {
+    margin-top: 15px;
+}
+
+.achievements h2 {
+    color: #1e4f91;
+    font-size: 22px;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-bottom: 1px solid #bdbdbd;
+    padding-bottom: 4px;
+    margin-bottom: 12px;
+}
+
+.achievements ul {
+    margin-left: 22px;
+}
+
+.achievements li {
+    font-size: 14px;
+    line-height: 1.3;
+    margin-bottom: 2px;
+}
+
+.achievements a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.achievements a:hover {
+    text-decoration: underline;
+}
+/* CERTIFICATIONS */
+
+.certifications {
+    margin-top: 15px;
+}
+
+.certifications h2 {
+    color: #1e4f91;
+    font-size: 22px;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-bottom: 1px solid #bdbdbd;
+    padding-bottom: 4px;
+    margin-bottom: 12px;
+}
+
+.certifications ul {
+    margin-left: 22px;
+}
+
+.certifications li {
+    font-size: 14px;
+    line-height: 1.3;
+    margin-bottom: 2px;
+}
+/* EDUCATION */
+
+.education {
+    margin-top: 15px;
+}
+
+.education h2 {
+    color: #1e4f91;
+    font-size: 22px;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-bottom: 1px solid #bdbdbd;
+    padding-bottom: 4px;
+    margin-bottom: 12px;
+}
+
+.education-item {
+    margin-bottom: 18px;
+}
+
+.education-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 4px;
+}
+
+.education .title {
+    font-size: 16px;
+    color: #000;
+    line-height: 1.4;
+}
+
+.education .date {
+    font-size: 14px;
+    color: #555;
+    white-space: nowrap;
+}
+
+.education p {
+    font-size: 14px;
+    margin: 2px 0;
+    line-height: 1.3;
+}
+.download-container{
+    width:900px;
+    margin:20px auto;
+    display:flex;
+    justify-content:flex-end;
+}
+
+.download-btn{
+    background:#1e4f91;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    font-size:15px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.download-btn:hover{
+    background:#163b6d;
+}
+@media print {
+
+    .header {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+    }
+
+    .left {
+        width: 60%;
+    }
+
+    .right {
+        width: 40%;
+        text-align: right;
+    }
+
+    .right p,
+    .right a {
+        word-break: break-word;
+        overflow-wrap: anywhere;
+        font-size: 12px;
+    }
+}
+.projects,
+.project,
+.internship,
+.internship-item,
+.achievements,
+.certifications,
+.education,
+.education-item {
+    page-break-inside: avoid;
+    break-inside: avoid;
+}
+h2,
+.project-header,
+.internship-header,
+.education-header {
+    page-break-after: avoid;
+    break-after: avoid;
+}
